@@ -1,0 +1,9 @@
+AI Contribution
+
+1. Tool used: Claude
+
+2. What I asked: I asked Claude to help me understand and implement the CalendarDate, CalendarEvent, MonthView, and CalendarApp classes. I asked for explanations of concepts like leap year logic, 2D arrays, parsing strings, and command processing.
+
+3. What helped: Claude explained how to fill a 2D array with day numbers for the month view, how to use substring to extract parts of commands, and how to validate input fields before creating objects.
+
+4. How I verified it: I typed and modified all the code myself in IntelliJ, ran the program with the sample input from the assignment, and verified that all commands produced the correct output including print, month, on, owned by, help, and quit.
